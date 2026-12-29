@@ -2,6 +2,11 @@
 
 Download each version from the [Releases page](https://github.com/Aronrox/vid-compress/releases).
 
+## 1.1.2 (29 December 2026)
+
+- See the app's version number next to its name
+- "Made by Aronrox ❤️" at the bottom of the app
+
 ## 1.1.0 (29 December 2026)
 
 - Choose a Light, Dark or AMOLED black theme from the button at the top right
