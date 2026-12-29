@@ -1,0 +1,11 @@
+:root{--bg:#fff;--ink:#10201f;--sub:#48605d;--deep:#0b4f49;--link:#0a6b61;--soft:#e6f7f3}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0b0f1c;--ink:#eef2fb;--sub:#a9b6cf;--link:#4fe0c1;--soft:#131a2c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link)}img{display:block;max-width:100%;height:auto}h1,h2{line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}h2{font-size:30px}
+nav,main,footer{max-width:1120px;margin:auto;padding:0 20px}nav{display:flex;justify-content:space-between;align-items:center;min-height:68px}nav a{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:700;text-decoration:none}nav a:first-child{color:var(--ink);font-size:19px}nav img{border-radius:9px}
+.hero{background:#0d3b3c;color:#fff;overflow:hidden}.hero div{max-width:1120px;margin:auto;padding:64px 20px 40px}.hero h1{font-size:clamp(38px,7vw,68px);max-width:13em}.hero p{font-size:20px;max-width:34em;margin:18px 0 0;color:#c9f5ea}.hero .soon{display:inline-block;background:#4fe0c1;color:#04261f;font-weight:700;font-size:17px;border-radius:12px;padding:9px 16px}.hero>img{width:100%;max-width:1120px;margin:auto}
+section{padding:60px 0 0}.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:26px}figure{margin:0}figure img{border-radius:20px;border:1px solid #2b3654}figcaption{margin-top:12px;color:var(--sub)}.note{color:var(--sub);font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.two div{background:var(--soft);border-radius:20px;padding:28px}
+footer{padding-top:48px;padding-bottom:40px;color:var(--sub);font-size:15px}
+.policy{max-width:720px}.policy h1{font-size:40px;margin-top:36px}.policy h2{font-size:22px;margin:34px 0 8px}.policy .lead{font-size:20px}.policy ul{padding-left:22px}.policy li{margin-bottom:6px}
+@media(max-width:800px){.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding:20px}.shots figure{flex:0 0 68%;scroll-snap-align:start}.two{grid-template-columns:1fr}.hero div{padding-top:44px}}
