@@ -2,6 +2,12 @@
 
 Download each version from the [Releases page](https://github.com/Aronrox/vid-compress/releases).
 
+## 1.1.3 (29 December 2026)
+
+- Much smaller download: 1.6 MB instead of 11.9 MB
+- The Messenger preset is now 100 MB, matching Messenger's current limit
+- Videos of unknown size now say "Unknown size" instead of "0 MB"
+
 ## 1.1.2 (29 December 2026)
 
 - See the app's version number next to its name

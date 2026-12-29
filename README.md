@@ -60,7 +60,7 @@ The app checks every finished file. If it's over your limit, it tries again.
 | WhatsApp, light | **16 MB** |
 | Discord | **20 MB** |
 | Discord Nitro Basic | **50 MB** |
-| Messenger | **25 MB** |
+| Messenger | **100 MB** |
 | Email | **18 MB** |
 
 Need something else? Set any size from **0.1 to 2,000 MB**.
