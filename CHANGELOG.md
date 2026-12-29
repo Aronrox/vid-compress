@@ -2,6 +2,12 @@
 
 Download each version from the [Releases page](https://github.com/Aronrox/vid-compress/releases).
 
+## 1.1.0 (29 December 2026)
+
+- Choose a Light, Dark or AMOLED black theme from the button at the top right
+- The Back button now closes an open window before leaving the app
+- The APK file name now includes the version number
+
 ## 1.0.0 (29 December 2026)
 
 First release.

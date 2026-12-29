@@ -9,7 +9,7 @@
 [![Works offline](https://img.shields.io/badge/works-offline-4fe0c1?style=for-the-badge&labelColor=0b0f1c)](#-private-by-design)
 [![No ads](https://img.shields.io/badge/ads-none-4fe0c1?style=for-the-badge&labelColor=0b0f1c)](#-private-by-design)
 
-<a href="https://github.com/Aronrox/vid-compress/releases/latest/download/VidCompress.apk"><img src="img/readme/download.png" alt="Download APK" width="260"></a>
+<a href="https://github.com/Aronrox/vid-compress/releases/latest"><img src="img/readme/download.png" alt="Download APK" width="260"></a>
 
 **[Website](https://aronrox.github.io/vid-compress/)** · **[All releases](https://github.com/Aronrox/vid-compress/releases)** · **[Changelog](CHANGELOG.md)** · **[Privacy](https://aronrox.github.io/vid-compress/privacy.html)**
 
@@ -47,6 +47,9 @@ The app checks every finished file. If it's over your limit, it tries again.
 <td width="50%" valign="top"><h3>🎛️ Your settings</h3>Mute the sound, or cap the resolution and frame rate.</td>
 <td width="50%" valign="top"><h3>🛟 Originals stay safe</h3>The app makes a new file and never changes your original.</td>
 </tr>
+<tr>
+<td colspan="2" valign="top"><h3>🎨 Three themes</h3>Switch between Light, Dark and AMOLED black.</td>
+</tr>
 </table>
 
 ## 📏 Size presets
@@ -81,7 +84,7 @@ Read the full [privacy policy](https://aronrox.github.io/vid-compress/privacy.ht
 
 ## 📥 Install
 
-1. On your Android phone, [download the APK](https://github.com/Aronrox/vid-compress/releases/latest/download/VidCompress.apk).
+1. On your Android phone, open the [latest release](https://github.com/Aronrox/vid-compress/releases/latest) and tap the file ending in `.apk`.
 2. Open the file. If Android asks, allow installs from your browser.
 3. Open **Vid Compress** and pick a video.
 
